@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Task List — EdBytes Milestone 3 (TASK-FSD-02)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <p class="eyebrow">EdBytes Milestone 3 &middot; TASK-FSD-02</p>
+      <h1>My task list</h1>
+      <p class="subtitle">Add tasks, remove completed items, and keep your list saved across browser refreshes.</p>
+    </header>
+
+    <section class="card" aria-labelledby="task-form-heading">
+      <h2 id="task-form-heading" class="visually-hidden">Add a new task</h2>
+      <form id="form" class="task-form" novalidate>
+        <div class="input-group">
+          <label for="text">Task</label>
+          <input
+            id="text"
+            name="task"
+            type="text"
+            maxlength="200"
+            placeholder="e.g., Review JavaScript arrays"
+            autocomplete="off"
+          >
+        </div>
+        <button type="submit" id="add-btn" class="btn-primary">Add Task</button>
+      </form>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+
+      <div class="list-header">
+        <h2>Tasks</h2>
+        <span id="task-count" class="task-count">0 tasks</span>
+      </div>
+
+      <p id="empty-state" class="empty-state">
+        Your task list is empty. Add a task above to get started!
+      </p>
+
+      <ul id="list" class="task-list"></ul>
+    </section>
+  </main>
+</body>
+</html>
